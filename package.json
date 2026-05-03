@@ -1,0 +1,10 @@
+{
+  "name": "omninomics-v500-safe-static",
+  "version": "5.0.1",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "build": "echo Static deployment - no build required"
+  },
+  "dependencies": {}
+}
