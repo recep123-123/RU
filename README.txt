@@ -1,3 +1,41 @@
+OMNINOMICS v5.0.2 — Vercel "Function must contain at least one property" Fix
+
+DÜZELTİLEN HATA:
+Vercel logundaki:
+  Error: Function must contain at least one property.
+
+Sebep:
+vercel.json içinde boş function config vardı:
+  "functions": {
+    "api/market.js": {},
+    "api/liquidity.js": {},
+    "api/attention.js": {}
+  }
+
+Vercel yeni CLI bunu kabul etmiyor. Bu blok tamamen kaldırıldı.
+API endpointleri rewrites ile çalışmaya devam eder.
+
+YÜKLEME:
+1. GitHub repo kökünü mümkünse temizle.
+2. Bu ZIP içindeki dosyaları repo köküne yükle.
+3. Commit changes.
+4. Vercel deploy'u yeniden başlat.
+5. Deploy sonrası Ctrl+F5 yap.
+
+Dosyalar:
+index.html
+package.json
+.vercelignore
+vercel.json
+README.txt
+api/
+  market.js
+  liquidity.js
+  attention.js
+
+Türev verileri karar sistemine bağlı değildir; sadece panelde izlenir.
+
+--- Önceki README ---
 OMNINOMICS v5.0.1 SAFE — Vercel Deploy Fix
 
 Bu paket, arkadaşının v5.0.0 paketinden üretildi.

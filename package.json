@@ -1,6 +1,6 @@
 {
-  "name": "omninomics-v500-safe-static",
-  "version": "5.0.1",
+  "name": "omninomics-v502-vercel-safe-static",
+  "version": "5.0.2",
   "private": true,
   "type": "commonjs",
   "scripts": {
